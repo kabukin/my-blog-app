@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Prisma 入門: データベース操作を簡単に",
+    "content": "## Prisma とは？\nPrisma は、Node.js とTypeScript のための次世代 ORM (Object-Relational Mapper) です。\nデータベースとのやり取りをより簡単かつ型安全に行うことができます。\n\n### 主な特徴\n- 型安全なデータベースアクセス\n- 自動マイグレーション\n- 直感的なクエリ API\n\nこのブログ記事では、 Prisma の基本的な使い方から、マイグレーション、リレーションの扱い方までを解説します。",
+    "published": true
+  },
+  {
+    "title": "Next.js App Router 徹底解説",
+    "content": "## App Router の登場\nNext.js 13 から導入された App Router は、従来の Pages Router に代わる新しいルーティングシステムです。\nサーバーコンポーネントとクライアントコンポーネントの概念を取り入れ、より柔軟でパワフルなアプリケーション構築が可能になりました。\n\n### メリット\n- **Layouts:** 共通の UI を簡単にネストできる\n- **Server Components:** デフォルトでサーバーサイドでレンダリング\n- **Streaming:** UI の一部を段階的に表示可能\n\nこの記事では、 App Router の基本的な使い方、ファイル規約、データフェッチ戦略などを詳しく見ていきます。",
+    "published": true
+  },
+  {
+    "title": "Tailwind CSS を使ったモダンな UI デザイン",
+    "content": "## なぜTailwind CSS なのか？\nTailwind CSS は、ユーティリティファーストの CSS フレームワークです。\nあらかじめ定義された小さなクラスを HTML に直接適用することで、驚くほど迅速にカスタムデザインを構築できます。\n\n```html\n<button class=\"bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded\">\n  Click me\n</button>\n```\n\n### 特徴\n- 高いカスタマイズ性\n- HTML から離れずにスタイリング\n- デザインシステム構築の容易さ\n\n本記事では、 Tailwind CSS のセットアップ方法から、基本的なユーティリティクラスの使い方、コンポーネント設計のベストプラクティスまでを紹介します。",
+    "published": false
+  }
+]

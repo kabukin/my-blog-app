@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:17-alpine # PostgreSQL のイメージ (バージョンはお好みで)
+    restart: always
+    environment:
+      POSTGRES_USER: myuser # 任意のユーザー名
+      POSTGRES_PASSWORD: mypassword # 任意のパスワード
+      POSTGRES_DB: myblogdb # 任意のデータベース名
+    ports:
+      - "5432:5432" # ローカルの5432番ポートをコンテナの5432番ポートにマッピング
+    volumes:
+      - postgres_data:/var/lib/postgresql/data # データ永続化のためのボリューム
+
+volumes:
+  postgres_data: # 名前付きボリュームの定義
