@@ -24,7 +24,8 @@ async function getPostById(id: string): Promise<Post | null> {
 }
 
 export async function generateMetadata({ params }: PostDetailPageProps) {
-  const post = await getPostById(params.id);
+  const { id } = await params;
+  const post = await getPostById(id);
   if (!post) {
     return { title: "記事が見つかりません" };
   }
@@ -35,7 +36,8 @@ export async function generateMetadata({ params }: PostDetailPageProps) {
 }
 
 export default async function PostDetailPage({ params }: PostDetailPageProps) {
-  const post = await getPostById(params.id);
+  const { id } = await params;
+  const post = await getPostById(id);
   if (!post) {
     notFound();
   }

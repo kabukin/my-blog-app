@@ -1,7 +1,6 @@
 import prisma from "@/lib/prisma";
 import fs from "fs";
 import path from "path";
-import type { Prisma } from "@prisma/client";
 
 async function main() {
   console.log(`Start seeding...`);
@@ -12,7 +11,7 @@ async function main() {
   // JSONファイルからデータを読み込む
   const seedDataPath = path.join(__dirname, "seed-data.json");
   const seedDataString = fs.readFileSync(seedDataPath, "utf-8");
-  const postsToCreate: Prisma.PostCreateInput[] = JSON.parse(seedDataString);
+  const postsToCreate: any[] = JSON.parse(seedDataString);
 
   for (const postData of postsToCreate) {
     const post = await prisma.post.create({
